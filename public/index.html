@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ВМЕСТЕ — совместный просмотр</title><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/providers.css">
+</head>
+<body>
+  <header><a class="brand" href="/">ВМЕСТЕ<span>●</span></a><div class="room">Комната <b id="roomId">—</b></div><button id="copy" class="ghost">Скопировать ссылку</button></header>
+  <main>
+    <section class="stage">
+      <div id="empty" class="empty"><div class="play">▶</div><h1>Смотреть лучше вместе.</h1><p>YouTube, прямая ссылка или ваш видеофайл.</p><button class="primary choose">Добавить видео</button></div>
+      <video id="video" controls playsinline hidden></video><div id="youtube" hidden></div><iframe id="embed" hidden allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+      <div class="connection"><i></i><span id="connection">Подключение…</span></div>
+    </section>
+    <aside>
+      <nav><button class="active">Чат</button><button class="choose">Видео</button></nav>
+      <div id="messages" class="messages"><div class="notice">Вы в комнате. Пригласите друзей по ссылке ✦</div></div>
+      <form id="chat"><input id="message" maxlength="500" placeholder="Написать сообщение…"><button>↑</button></form>
+    </aside>
+  </main>
+  <dialog id="picker"><div class="modal"><button id="close" class="close">×</button><small>НОВОЕ ВИДЕО</small><h2>Что будем смотреть?</h2><label>Ссылка на видео<input id="url" placeholder="YouTube, Vimeo, Rutube, Dailymotion или MP4"></label><button id="openUrl" class="primary">Открыть ссылку</button><div id="urlError" class="error"></div><div class="providers">YouTube · Vimeo · Rutube · Dailymotion · прямые ссылки</div><div class="or">или</div><label class="upload">Выберите видеофайл<input id="file" type="file" accept="video/*"><span>MP4, WebM, OGG, MOV — до 1 ГБ</span></label><div id="progress"></div></div></dialog>
+  <script src="https://www.youtube.com/iframe_api"></script><script src="/app.js"></script>
+</body></html>
